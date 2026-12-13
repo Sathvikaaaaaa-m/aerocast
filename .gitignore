@@ -32,3 +32,29 @@ backend/.env
 __pycache__/
 *.pyc
 .venv/
+
+
+# Additional security exclusions
+.env.*
+!.env.example
+
+# Private keys and certificates
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Python environments
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+
+# Machine learning artifacts
+*.joblib
+*.pickle
+
+# Temporary files
+*.bak
+*.tmp
+structure.txt
